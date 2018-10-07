@@ -22,3 +22,17 @@ When RTT>BaseRTT, there is a bottleneck link wherethe packets of the connection 
 Vegas attempts to keep N to a small range by adjusting the TCP window size proactively, thus avoiding packet loss due to buffer overflow altogether. Unfortunately, this proactive window adjustment also puts Vegas at a disadvantage when there are coexisting Reno connections in its path since it is less aggressive than Reno’s policy, which continues to increase window size until packet loss occurs.
 
 A second problem with Vegas is that the backlog it measures is not necessary the data backlog. In asymmetric networks where the bottleneck link is on the reverse path, the backlog N as indicated by the above equation may be due to the backlog of TCP acknowledgment on the bottleneck link. Because of this backlog, Vegas would not continue to increase the window size to allow a higher data-sending rate on the forward path even though its forward path is still congestion free. Reno, in contrast, probes for additional forward bandwidth by increasing window size continually. 
+
+<b>Congestion Control Based on Connection State</b><br>
+there are several algorithms used by veno from different tcp used and how it modifies them.
+a) Slow Start Algorithm(SS) : During starting phase of connection TCP Reno sets its window size to one .After each packet is ack the window size keeps on increasing by one. this results in exponential incerase of the sending rate over time until packet loss is experienced veno uses same intial slow start algo as Reno 
+
+b) Additive Increase Algorithm : other factor along with the window size is window threshold parameter if window size is below threshold then slow start algorithm adjusts the window size if its is more than the threshold then window increase rate will be reduced to prevent congestion 
+
+> If ( N < B)       // available bandwidth not fully utilized<br>
+  set cwnd = cwnd+1/cwnd when each new ACK is received<br>
+
+> else if (N => B)  // available bandwidth fully utilized <br>
+  set cwnd = cwnd+1/cwnd when every other new ACK is received<br>
+
+where N = backlog packetsand B = buffer exceeds
