@@ -35,4 +35,4 @@ b) Additive Increase Algorithm: another factor along with the window size is win
 > else if (N => B)  // available bandwidth fully utilized <br>
   set cwnd = cwnd+1/cwnd when every other new ACK is received<br>
 
-where N = backlog packetsand B = buffer exceeds
+where N = backlog packets and B = buffer exceeds
