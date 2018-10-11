@@ -45,30 +45,22 @@ has not expired. A complementary algorithm to fast retransmit,
 called fast recovery, is then employed to alleviate the conges-
 tion as follows.
 1) Retransmit the missing packet
-set ssthresh = cwnd/2
-set cwnd = ssthresh + 3
+> set ssthresh = cwnd/2
+> set cwnd = ssthresh + 3
 2) Each time another dup ACK arrives, increment cwnd by
 one packet.
-3) When the next ACK acknowledging new data arrives, set
-cwnd to ssthresh (value in step 1).
+3) When the next ACK acknowledging new data arrives, 
+> set cwnd to ssthresh (value in step 1).
+
 Veno modifies only the part in step 1 where ssthresh is set.
 Specifically
-if (N<b) random loss due to bit errors is most likely to have occurred
-ssthresh = cwnd*(4/5);
-else ssthresh = cwnd/2; // congestive loss
-is most likely to have occurred
-other words, if the connection is not in the congestive state
-N<b), Veno assumes that the loss is random.
-In summary, Veno only refines the additive increase, mul-
-tiplicative decrease (AIMD) mechanism of Reno. All other
-parts of Reno, including initial slow start, fast retransmit,
-fast recovery, computation of the retransmission timeout, and
-the backoff algorithm remain intact. Only the sender stack is
-modified.
 
-A final point to be noted is that the clock resolution in the
-conventional TCP is 500 ms, which is too coarse grained for the
-measurement of RTT for calculation of the Actual and Expected
-rates. In Veno, a millisecond resolution timestamp is recorded
-for each transmitted segment once the connection leaves the ini-
-tial slow start stage.
+> if (N < β) // random loss due to bit errors is most likely to have occurred
+
+> ssthresh = cwnd*(4/5);
+
+> else ssthresh = cwnd/2; // congestive loss is most likely to have occurred other words, if the connection is not in the congestive state (N < β), Veno assumes that the loss is random.
+
+In summary, Veno only refines the additive increase, multiplicative decrease (AIMD) mechanism of Reno. All other parts of Reno, including initial slow start, fast retransmit, fast recovery, computation of the retransmission timeout, and the backoff algorithm remain intact. Only the sender stack is modified.
+
+A final point to be noted is that the clock resolution in the conventional TCP is 500 ms, which is too coarse grained for the measurement of RTT for calculation of the Actual and Expected rates. In Veno, a millisecond resolution timestamp is recorded for each transmitted segment once the connection leaves the initial slow start stage.
