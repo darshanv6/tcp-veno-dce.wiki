@@ -23,16 +23,52 @@ Vegas attempts to keep N to a small range by adjusting the TCP window size proac
 
 The second problem with Vegas is that the backlog it measures is not necessary the data backlog. In asymmetric networks where the bottleneck link is on the reverse path, the backlog N as indicated by the above equation may be due to the backlog of TCP acknowledgment on the bottleneck link. Because of this backlog, Vegas would not continue to increase the window size to allow a higher data-sending rate on the forward path even though its forward path is still congestion free. Reno, in contrast, probes for additional forward bandwidth by increasing window size continually. 
 
-<b>Congestion Control Based on Connection State</b><br>
-there are several algorithms used by veno from different TCP used and how it modifies them.<br>
-a) Slow Start Algorithm(SS): During the starting phase of connection TCP Reno sets its window size to one.After each packet is ack the window size keeps on increasing by one. this results in exponential increase of the sending rate over time until packet loss is experienced veno uses same initial slow start algo as Reno <br>
+## Congestion Control Based on Connection State
+
+There are several algorithms used by Veno from different TCP used and how it modifies them:
+a) Slow Start Algorithm(SS): During the starting phase of connection TCP Reno sets its window size to one.After each packet is ack the window size keeps on increasing by one. this results in exponential increase of the sending rate over time until packet loss is experienced Veno uses same initial slow start algorithm as Reno 
 
 b) Additive Increase Algorithm: another factor along with the window size is window threshold parameter if the window size is below the threshold then slow start algorithm adjusts the window size if it is more than the threshold then window increase rate will be reduced to prevent congestion 
-<br>
-> If ( N < B)       // available bandwidth not fully utilized<br>
-  set cwnd = cwnd+1/cwnd when each new ACK is received<br>
 
-> else if (N => B)  // available bandwidth fully utilized <br>
-  set cwnd = cwnd+1/cwnd when every other new ACK is received<br>
+> If ( N < β)       // available bandwidth not fully utilized set cwnd = cwnd+1/cwnd when each new ACK is received
 
-where N = backlog packets and B = buffer exceeds
+> else if (N => β)  // available bandwidth fully utilized set cwnd = cwnd+1/cwnd when every other new ACK is received
+
+where N = backlog packets and β = buffer exceeds
+
+c) Multiplicative Decrease Algorithm:In Reno, there are two ways to detect packet loss. A packet can be declared to be
+lost if it has not been acknowledged by the receiver when a timer expires. If that is the case, the slow-start algorithm is initiated and again with ssthresh set to cwnd/2 and cwnd reset to one. The expiration of timer is interpreted as an indication of severe congestion. Veno does not modify this part of the algorithm.
+
+Reno also employs another algorithm, fast retransmit, to detect packet loss. Each time the receiver in a Reno connection receives an out-of-order packet, it retransmits the last ACK to the sender. In Reno, when the sender receives three duplicate ACKs, it
+declares the corresponding packet to be lost even if the timer
+has not expired. A complementary algorithm to fast retransmit,
+called fast recovery, is then employed to alleviate the conges-
+tion as follows.
+1) Retransmit the missing packet
+set ssthresh = cwnd/2
+set cwnd = ssthresh + 3
+2) Each time another dup ACK arrives, increment cwnd by
+one packet.
+3) When the next ACK acknowledging new data arrives, set
+cwnd to ssthresh (value in step 1).
+Veno modifies only the part in step 1 where ssthresh is set.
+Specifically
+if (N<b) random loss due to bit errors is most likely to have occurred
+ssthresh = cwnd*(4/5);
+else ssthresh = cwnd/2; // congestive loss
+is most likely to have occurred
+other words, if the connection is not in the congestive state
+N<b), Veno assumes that the loss is random.
+In summary, Veno only refines the additive increase, mul-
+tiplicative decrease (AIMD) mechanism of Reno. All other
+parts of Reno, including initial slow start, fast retransmit,
+fast recovery, computation of the retransmission timeout, and
+the backoff algorithm remain intact. Only the sender stack is
+modified.
+
+A final point to be noted is that the clock resolution in the
+conventional TCP is 500 ms, which is too coarse grained for the
+measurement of RTT for calculation of the Actual and Expected
+rates. In Veno, a millisecond resolution timestamp is recorded
+for each transmitted segment once the connection leaves the ini-
+tial slow start stage.
