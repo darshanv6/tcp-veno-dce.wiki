@@ -8,8 +8,13 @@ In this project, the aim is to validate ns-3 TCP Veno implementation by comparin
  <li> <a href="https://www.nsnam.org/overview/projects/direct-code-execution/">Direct Code Execution overview</a>
  <li> <a href="https://elixir.bootlin.com/linux/v4.4/source/net/ipv4/tcp_veno.c">Linux kernel code</a>
  <li> <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1177186>TCP Veno paper</a> 
- <li> <a href="ns-3.xx/src/internet/model/tcp-veno.{h, cc}">ns-3 code for TCP Veno</a> 
+ <li> <a href="ns-3.xx/src/internet/model/tcp-veno.{h, cc}">ns-3 code for TCP Veno</a>
+ <li> <a href="https://www.nsnam.org/docs/dce/manual/html/index.html">DCE Manual</a> 
 
 <h2>Week 1</h2>
 <li> Create the wiki page
 <li> Study the paper ns-3 code for TCP Veno<br>
+
+<h2>Week 2</h2>
+<li> Getting started with DCE
+<li> Running sample scripts using DCE
