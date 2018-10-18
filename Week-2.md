@@ -32,4 +32,11 @@
 3. `export PYTHONPATH=$PYTHONPATH:$BAKE_HOME` <br>
 4. `cd dce-linux-dev`<br>
 5. `bake.py build`<br>
+
+> <b>Debugging ur Code using gdb </b>
+1. `./waf shell` <br>
+2. `gdb build/bin/sample`<br>
+3. `start` <br>
+4. `press ctrl+x+a`<br>
+5. `Now you can debug your program by executing it line by line. You can use n command to execute next line.`
 ***
