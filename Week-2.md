@@ -39,4 +39,7 @@
 3. `start` <br>
 4. `press ctrl+x+a`<br>
 5. `Now you can debug your program by executing it line by line. You can use n command to execute next line.`
+
 ***
+> <b>Running a program in DCE</b><br>
+> <b>Output of program</b>
