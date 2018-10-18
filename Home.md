@@ -18,3 +18,7 @@ In this project, the aim is to validate ns-3 TCP Veno implementation by comparin
 <h2>Week 2</h2>
 <li> Getting started with DCE
 <li> Running sample scripts using DCE
+
+<h2>Week 3</h2>
+<li> Learning the syntax for writing DCE code 
+<li> Creating a topology and testing it 
