@@ -42,4 +42,73 @@
 
 ***
 > <b>Running a program in DCE</b><br>
-> <b>Output of program</b>
+  Once DCE is successfully installed, example files can be executed using iperf
+1. `cd source/ns-3-dce<br>
+2. `./waf --run dce-iperf<br>
+<br>
+  The above commands create directories that contain the outputs of different executables, take a look at the server (node 1) output:
+<pre>
+$ cat files-1/var/log/*/stdout
+------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size:  124 KByte (default)
+------------------------------------------------------------
+[  4] local 10.1.1.2 port 5001 connected with 10.1.1.1 port 49153
+[ ID] Interval       Transfer     Bandwidth
+[  4]  0.0-11.2 sec  5.75 MBytes  4.30 Mbits/sec
+</pre>
+and the client output below:<br>
+<pre>
+$ cat files-0/var/log/*/stdout
+------------------------------------------------------------
+Client connecting to 10.1.1.2, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  3] local 10.1.1.1 port 60120 connected with 10.1.1.2 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  3]  0.0- 1.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  1.0- 2.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  2.0- 3.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  3.0- 4.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  4.0- 5.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  5.0- 6.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  6.0- 7.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  7.0- 8.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  8.0- 9.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  9.0-10.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  0.0-10.2 sec  5.88 MBytes  4.84 Mbits/sec
+</pre>
+The command line option –stack=linux makes the simulation use the Linux kernel stack instead of ns-3 network stack.<br>
+Server output<br>
+<pre>
+$ cat files-1/var/log/*/stdout
+------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  4] local 10.1.1.2 port 5001 connected with 10.1.1.1 port 60120
+[ ID] Interval       Transfer     Bandwidth
+[  4]  0.0-11.2 sec  5.88 MBytes  4.41 Mbits/sec
+</pre>
+Client output<br>
+<pre>
+$ cat files-0/var/log/*/stdout
+------------------------------------------------------------
+Client connecting to 10.1.1.2, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  3] local 10.1.1.1 port 60120 connected with 10.1.1.2 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  3]  0.0- 1.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  1.0- 2.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  2.0- 3.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  3.0- 4.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  4.0- 5.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  5.0- 6.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  6.0- 7.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  7.0- 8.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  8.0- 9.0 sec   512 KBytes  4.19 Mbits/sec
+[  3]  9.0-10.0 sec   640 KBytes  5.24 Mbits/sec
+[  3]  0.0-10.2 sec  5.88 MBytes  4.84 Mbits/sec
+</pre>
+
