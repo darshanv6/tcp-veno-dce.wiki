@@ -13,11 +13,10 @@ Here are a few DCE helper classes that can be used in ns-3 scripts :
 |QuaggaHelper|ns3/quaggahelper.h|This helper is a subclass of DceApplicationHelper. It will help you to setup Quagga applications|
 
 
-**Note** that the table above indicates the name of includes, so you can look at the comments in them, but in reality for
-DCE use you need to include only the file ns3/dce-module.h.
+**Note** that the table above indicates the name of includes, but in reality for DCE only the file ns3/dce-module.h has to be included.
 
-The directory named myscripts is a good place to place your scripts. To create a new script you should create a
-new directory under myscripts, and put your sources and a configuration file for waf build system, this file should
+The directory named myscripts is a good place to do scratch work. To create a new script, create a
+new directory under myscripts and then put the sources and a configuration file for waf build system, this file should
 be named wscript.
 
 
