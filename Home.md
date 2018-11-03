@@ -22,3 +22,12 @@ In this project, the aim is to validate ns-3 TCP Veno implementation by comparin
 <h2>Week 3</h2>
 <li> Learning the syntax for writing DCE code 
 <li> Creating a topology and testing it 
+
+<h2>Week 4</h2>
+<li> Runnning the gfc-dumb bell topology using linux and ns3
+<li> generating graphs and comparing both cwnd and queue size of linux and ns3
+
+<h2>Week 5</h2>
+<li> going through the code of linux kernal of tcp-veno
+<li> going through  the code of ns3 tcp-veno
+<li> Spot the parameters which which are being implemented in linux code and check wheather those parameters are implemented in ns3 it not do the changes and run the code and get the graphs
