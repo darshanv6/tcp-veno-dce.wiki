@@ -1,0 +1,1 @@
+getting the graphs of the gfc dumbbell
