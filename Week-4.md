@@ -1,5 +1,6 @@
 <h3>Creating a topology</h3>
-![Topology](https://github.com/darshanv6/tcp-veno-dce/blob/master/topology.jpg)
+
+[[https://github.com/darshanv6/tcp-veno-dce/blob/master/topology.jpg|alt=Topology]]
 
 Part (a) corresponds to a dumbbell topology & part (b) corresponds to gfc topology. We have chosen gfc topology where TCP Veno will be implemented. 
 `Advantages of gfc topology
