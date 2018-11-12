@@ -93,19 +93,19 @@ The following results are obtained over dumbbell topology with two nodes on eith
 * PacketSize : 1446/2 
 
 ### cwndA
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndA.png[cwndA]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndA.png[cwndA]
 
 ### cwndB
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndB.png[cwndB]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndB.png[cwndB]
 
 ### cwndC
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndC.png[cwndC]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndC.png[cwndC]
 
 ### cwndD
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndD.png[cwndD]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndD.png[cwndD]
 
 ### cwndE
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndE.png[cwndE]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndE.png[cwndE]
 
 ### Queue
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndA.png[cwndA]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/Queue comparision.png[cwndA]
