@@ -108,4 +108,4 @@ image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize
 image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndE.png[cwndE]
 
 ### Queue
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/Queue comparision.png[cwndA]
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/Queue comparision.png[Queue Comparision]
