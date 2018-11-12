@@ -1,4 +1,4 @@
-*trying out different parameters for the topology and ns3 tcp-veno source code and plotting the graphs*
+#*trying out different parameters for the topology and ns3 tcp-veno source code and plotting the graphs*
 # Week 4 Synopsis
 
 ## Simulation of TCP Veno over Dumbbell Topology
@@ -78,4 +78,34 @@ image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/Cw
 The graphs seems to be overly deviating with the Higher Bandwidth and Lesser Delay between nodes.
 Hence for TCP Veno Lower bandwidth is necessary.
 
+### Approach 3
 
+The following results are obtained over dumbbell topology with two nodes on either side of the routers with parameters set as shown. 
+
+* Bandwidth between node and router   : 150 Mbps
+* Bandwidth between router and router : 150 Mbps
+* Delay between two routers : 0.00075ms
+* Delay between node A and router : 0.00025ms
+* Delay between node B and router : 0.0001ms
+* Initial congestion window size : 10
+* Start Time  : 10 , Stop Time :30
+* TcpSocketFactory : Tcp-Veno
+* PacketSize : 1446/2 
+
+### cwndA
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndA.png[cwndA]
+
+### cwndB
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndB.png[cwndB]
+
+### cwndC
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndC.png[cwndC]
+
+### cwndD
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndD.png[cwndD]
+
+### cwndE
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndE.png[cwndE]
+
+### Queue
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/CwndA.png[cwndA]
