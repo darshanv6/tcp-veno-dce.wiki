@@ -9,7 +9,6 @@ The advantages of using this topology are many. Firstly, every node is free to b
 
 <h3> Comparison on TCP Veno on Linux and ns-3</h3>
 
-[[https://github.com/darshanv6/tcp-veno-dce/blob/master/IMG-20181104-WA0001.jpg|alt=Topology]]
 
 As observed, linux graph increases its cwnd at a slower pace compared to ns-3 graph. Due to the steep climbs as seen in the ns3 graphs, the multiplicative decrease on packet losses causes its net throughput to be lesser than the corresponding linux implementation. Here, ns3 graph is seen to be more aggressive as it demands high bandwidth, which is characteristic of TCP Reno. Meanwhile, linux graph shows that the implementation in linux makes efficient use of the available bandwidth, allowing it to give a better performance than the ns-3 implementation.
 
