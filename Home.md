@@ -38,7 +38,7 @@ In this project, the aim is to validate ns-3 TCP Veno implementation by comparin
 <li> Implementing experimental setup given in the papaer of tcp-veno 
 <li> Trying with enabled Prr,disabled ECN,Data Size=1460, Beta value in NS3 code 
 
-<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Final">Final</a></h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-7">Final</a></h2>
 <li> with Low bandwith and delay 
 <li> enabled Sack, disabled Fack,Dsack
 <li> correcting beta value in ns3 source code,enabled PRR and disabled ECN 
