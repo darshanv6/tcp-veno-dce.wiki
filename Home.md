@@ -11,23 +11,34 @@ In this project, the aim is to validate ns-3 TCP Veno implementation by comparin
  <li> <a href="ns-3.xx/src/internet/model/tcp-veno.{h, cc}">ns-3 code for TCP Veno</a>
  <li> <a href="https://www.nsnam.org/docs/dce/manual/html/index.html">DCE Manual</a> 
 
-<h2>Week 1</h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-1">Week 1</a></h2>
 <li> Create the wiki page
 <li> Study the paper ns-3 code for TCP Veno<br>
 
-<h2>Week 2</h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-2">Week 2</a></h2>
 <li> Getting started with DCE
 <li> Running sample scripts using DCE
 
-<h2>Week 3</h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-3">Week 3</a></h2>
 <li> Learning the syntax for writing DCE code 
 <li> Creating a topology and testing it 
 
-<h2>Week 4</h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-4">Week 4</a></h2>
 <li> Runnning the gfc-dumb bell topology using Linux and ns3
 <li> generating graphs and comparing both cwnd and queue size of Linux and ns3
 
-<h2>Week 5</h2>
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-5">Week 5</a></h2>
 <li> going through the code of Linux kernel of tcp-veno
 <li> going through  the code of ns3 tcp-veno
 <li> Spot the parameters which are being implemented in linux code and check whether those parameters are implemented in ns3 it not do the changes and run the code and get the graphs
+
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Week-6">Week 6</a></h2>
+<li> Difference with bandwith and delay 
+<li> Difference with Sack,Fack,Dsack
+<li> Implementing experimental setup given in the papaer of tcp-veno 
+<li> Trying with enabled Prr,disabled ECN,Data Size=1460, Beta value in NS3 code 
+
+<h2><a href="https://github.com/darshanv6/tcp-veno-dce/wiki/Final">Final</a></h2>
+<li> with Low bandwith and delay 
+<li> enabled Sack, disabled Fack,Dsack
+<li> correcting beta value in ns3 source code,enabled PRR and disabled ECN 
