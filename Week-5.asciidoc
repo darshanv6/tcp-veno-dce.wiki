@@ -1,5 +1,3 @@
-# Week 4 Synopsis
-
 ## Simulation of TCP Veno over Dumbbell Topology
 ## Trial and error approach
 
