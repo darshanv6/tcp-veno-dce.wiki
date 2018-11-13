@@ -89,8 +89,6 @@ The following results are obtained over dumbbell topology with two nodes on eith
 * TcpSocketFactory : Tcp-Veno
 * PacketSize : 1446/2 
 
-As you can see, we tried reducing the size of the packets but we did not get similar graphs. 
-
 ### cwndA
 image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndA.png[cwndA]
 
@@ -108,3 +106,7 @@ image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize
 
 ### Queue
 image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/Queue-comparison.png[Queue Comparision]
+
+### Result
+
+As you can see, we tried reducing the size of the packets but we got very dissimilar graphs. 
