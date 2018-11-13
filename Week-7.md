@@ -20,8 +20,8 @@ The following results are obtained over dumbbell topology with five nodes on eit
 
 Also during simulation ECN is disabled.
 With enabling Prr the graphs obtained are shown below.
-with enabling Sack in linux and disabling Fack,Dsack in linux as they are not implemented in NS3<br>
-Different trail were done on the bases on Fack,Sack,Dsack, <br>Along congestion window size reduced to 0 but still the graph have similar pattern as Linux stack but they dont coinside all the time
+with enabling SACK in Linux and disabling FACK,DSACK in Linux as they are not implemented in NS3<br>
+Different trail were done on the bases on FACK,SACK,DSACK, <br>Along congestion window size reduced to 0 but still the graph had a pattern similar to Linux stack but they did not coincide all the time. 
 
 Using Linux and ns3 Stack, the congestion window and queue graphs are as follows.
 
