@@ -3,7 +3,7 @@
 ## Simulation of TCP Veno over Dumbbell Topology
 ## Trial and error approach
 
-### Approach 3
+### Approach 4
 
 The following results are obtained over dumbbell topology with five nodes on either side of the routers with parameters set as shown.
 
@@ -44,7 +44,7 @@ Using Linux and ns3 Stack, the congestion window and queue graphs are as follows
 The Graphs seems to be somewhat converging compared to previous results.
 Next we try disabling Fack,Sack,Dsack for linux stack and reduce more bandwidth.
 
-### Approach 4
+### Approach 5
 
 The following results are obtained over dumbbell topology with five nodes on either side of the routers with parameters set as shown.
 
@@ -61,7 +61,7 @@ The following results are obtained over dumbbell topology with five nodes on eit
 
 Also during simulation ECN is disabled.
 With disabling Prr the graphs obtained are shown below.
-Disabling Fack,Sack,Dsack
+Disabling fack,sack,dsack
 
 Using Linux and ns3 Stack, the congestion window and queue graphs are as follows.
 
@@ -83,4 +83,4 @@ Using Linux and ns3 Stack, the congestion window and queue graphs are as follows
 ### Queue 
 ![queue](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/2.1/Queue%20comparison.png)
 ### Result 
-The Graphs shows that disabling Sack Effects linux satck more compared to Fack,Dsack.
+The Graphs shows that disabling Sack affects linux satck more compared to Fack,Dsack.
