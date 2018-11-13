@@ -1,4 +1,3 @@
-#*trying out different parameters for the topology and ns3 tcp-veno source code and plotting the graphs*
 # Week 4 Synopsis
 
 ## Simulation of TCP Veno over Dumbbell Topology
@@ -107,5 +106,5 @@ image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize
 ### cwndE
 image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/CwndE.png[cwndE]
 
-### Queue
-image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/set2-prr/Queue-comparision.png[Queue Comparision]
+### Queue Size
+image::https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/7packetSize/Queue-comparision.png[Queue Comparision]
