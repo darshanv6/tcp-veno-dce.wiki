@@ -42,9 +42,43 @@ Using Linux and ns3 Stack, the congestion window and queue graphs are as follows
 
 ### Result 
 The Graphs seems to be somewhat converging compared to previous results.
-Next we try disabling Fack,Sack,Dsack for linux stack and reduce more bandwidth.
+Next we try disabling FACK,SACK,DSACK for linux stack and reduce more bandwidth.
 
 ### Approach 5
+
+The following results are obtained over dumbbell topology with five nodes on either side of the routers with parameters set as shown.
+
+* useEcn 1
+* queue_disc_type ns3::FifoQueueDisc
+* dataSize 1446
+* delAckCount 2
+* stopTime 30
+* Bandwidth between node and router : 10 Mbps
+* Bandwidth between router and router : 1 Mbps
+
+### CwndA
+![CwndA](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/9/CwndA.png)
+
+### CwndB
+![CwndB](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/9/CwndB.png)
+
+### CwndC
+![CwndC](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/9/CwndC.png)
+
+### CwndD
+![CwndD](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/9/CwndD.png)
+
+### CwndE
+![CwndE](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/9/CwndE.png)
+
+### Queue Comparision
+![CwndE](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/9/Queue-comparison.png)
+
+### Result
+
+By changing the bandwidth and enabling ECN, we have got graphs which match. But the queue size graph still varies a lot. 
+
+### Approach 6
 
 The following results are obtained over dumbbell topology with five nodes on either side of the routers with parameters set as shown.
 
@@ -60,8 +94,8 @@ The following results are obtained over dumbbell topology with five nodes on eit
 * Initial congestion window size : 10
 
 Also during simulation ECN is disabled.
-With disabling Prr the graphs obtained are shown below.
-Disabling fack,sack,dsack
+With disabling PRR the graphs obtained are shown below.
+Disabling FACK,SACK,DSACK
 
 Using Linux and ns3 Stack, the congestion window and queue graphs are as follows.
 
@@ -83,4 +117,4 @@ Using Linux and ns3 Stack, the congestion window and queue graphs are as follows
 ### Queue 
 ![queue](https://github.com/darshanv6/tcp-veno-dce/blob/master/Results/2.1/Queue%20comparison.png)
 ### Result 
-The Graphs shows that disabling Sack affects linux satck more compared to Fack,Dsack.
+The Graphs shows that disabling SACK affects Linux SACK more compared to FACK,DSACK.
