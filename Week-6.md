@@ -18,7 +18,7 @@ The following results are obtained over dumbbell topology with five nodes on eit
 * Initial congestion window size : 10
 
 Also during simulation ECN is disabled.
-With enabling Prr the graphs obtained are shown below.
+With enabling PRR the graphs obtained are shown below.
 
 Using Linux and ns3 Stack, the congestion window and queue graphs are as follows.
 
