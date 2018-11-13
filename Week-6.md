@@ -1,5 +1,3 @@
-# Week 6 Synopsis
-
 ## Simulation of TCP Veno over Dumbbell Topology
 ## Trial and error approach
 
