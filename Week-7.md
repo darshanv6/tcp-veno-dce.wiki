@@ -17,7 +17,7 @@ The following results are obtained over dumbbell topology with five nodes on eit
 * dataSize :1460
 
 Also during simulation ECN is disabled.
-With enabling Prr the graphs obtained are shown below.
+With enabling PRR the graphs obtained are shown below.
 with enabling SACK in Linux and disabling FACK,DSACK in Linux as they are not implemented in NS3<br>
 Different trail were done on the bases on FACK,SACK,DSACK, <br>Along congestion window size reduced to 0 but still the graph had a pattern similar to Linux stack but they did not coincide all the time. 
 
@@ -56,7 +56,7 @@ The following results are obtained over dumbbell topology with five nodes on eit
 * dataSize :1460
 
 Also during simulation ECN is disabled.
-With enabling Prr the graphs obtained are shown below.
+With enabling PRR the graphs obtained are shown below.
 with enabling SACK in Linux and disabling FACK,DSACK in Linux as they are not implemented in NS3<br>
 Different trail were done on the bases on FACK,SACK,DSACK, <br>Along congestion window size reduced to 0 but still the graph had a pattern similar to Linux stack but they did not coincide all the time. 
 
